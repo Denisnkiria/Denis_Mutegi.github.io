@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_5ofbOLcBCiW" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Under water arc welding</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Under_water_arc_welding_ORG">
+    <organization identifier="Under_water_arc_welding_ORG">
+      <title>Under water arc welding</title>
+      <item identifier="Machine_Learning_1_SCO" isvisible="true" identifierref="__5ofbOLcBCiW_RES">
+        <title>Under water arc welding</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__5ofbOLcBCiW_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/6mqoSLZZH6e_80.jpg" />
+      <file href="story_content/6JYi4vi26sd_44100_56_0.mp3" />
+      <file href="mobile/5iTrsuLfvUf.png" />
+      <file href="mobile/6ASlrZNHdNV.png" />
+      <file href="mobile/63VrG4J9ZVp.png" />
+      <file href="mobile/5r759aklpCl.png" />
+      <file href="mobile/6Ioe73qreOS.png" />
+      <file href="mobile/6LHSYE03HXq.png" />
+      <file href="mobile/6X6zltBZdco.png" />
+      <file href="mobile/5W94FBUet88.png" />
+      <file href="mobile/5pVioFYjRmy.png" />
+      <file href="story_content/6KsH5wazgdn_44100_56_0.mp3" />
+      <file href="mobile/5zdFYU4dPc5_80_P_0_0_612_380.jpg" />
+      <file href="story_content/5rBMG8n188C_44100_56_0.mp3" />
+      <file href="mobile/5yO7cYsTbsj.png" />
+      <file href="story_content/6i3SIujjLEv_44100_56_0.mp3" />
+      <file href="story_content/66pY1L58LU0_captions.js" />
+      <file href="story_content/5lMuypHo2gy_44100_56_0.mp3" />
+      <file href="story_content/5fEsLbtRzr1_captions.js" />
+      <file href="story_content/6MwTDAjep6M_44100_56_0.mp3" />
+      <file href="story_content/6EY3soTwSIP_captions.js" />
+      <file href="story_content/5zC9zS4DNKy_44100_56_0.mp3" />
+      <file href="story_content/6NNr9FwZbMR_captions.js" />
+      <file href="story_content/5xZEFofTFfx_44100_56_0.mp3" />
+      <file href="story_content/6TUzIUeqacv_captions.js" />
+      <file href="story_content/6EQ2WASWkjW_44100_56_0.mp3" />
+      <file href="story_content/5uKF95Ltcca_captions.js" />
+      <file href="story_content/6pJfYIBDhBb_44100_56_0.mp3" />
+      <file href="story_content/5oBC0QgX0vU_captions.js" />
+      <file href="story_content/5qVSSsJz9OB_44100_56_0.mp3" />
+      <file href="story_content/6Svf8Dh7FTH_captions.js" />
+      <file href="story_content/5co1bf0Vs3X_44100_56_0.mp3" />
+      <file href="story_content/6NZUPoVXEuP_captions.js" />
+      <file href="story_content/5gItVFGY0uL_44100_56_0.mp3" />
+      <file href="story_content/6bi6YiZCuUe_captions.js" />
+      <file href="story_content/6EbMcbz1GtE_44100_56_0.mp3" />
+      <file href="story_content/6OTUdFWo5Xp_captions.js" />
+      <file href="story_content/64cyADf9sIa_44100_56_0.mp3" />
+      <file href="story_content/60OGKPmCALV_captions.js" />
+      <file href="story_content/6TL9bEc5nio_44100_56_0.mp3" />
+      <file href="story_content/5ZvpKYs3Wv0_captions.js" />
+      <file href="story_content/686nRjiOHwQ_44100_56_0.mp3" />
+      <file href="story_content/6eXjqhlWdKP_captions.js" />
+      <file href="story_content/6UHVUjyZ85Y_44100_56_0.mp3" />
+      <file href="story_content/66GLbSdqLZO_captions.js" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5cxq4IXqwQd.js" />
+      <file href="html5/data/js/5u9zR13xxPW.js" />
+      <file href="html5/data/js/5V0GNgwxSQ9.js" />
+      <file href="html5/data/js/62rWKlgM6vC.js" />
+      <file href="html5/data/js/69PEYrAf8JU.js" />
+      <file href="html5/data/js/6aUITnLd9n7.js" />
+      <file href="html5/data/js/6cB2s63K1PJ.js" />
+      <file href="html5/data/js/6S9C925YSZk.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>

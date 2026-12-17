@@ -1,0 +1,1879 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bwFrame xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" default_layout="pnxanbnsnfns11111000111" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="false" chromeless="false" outputtype="undefined" theme="unified" themeAccentColor="0xFFFFFF">
+  <layouts>
+    <layout name="npnxnanbsnfns11111110111" font="Arial" controllayout="npnxnanbsnfns11111110111" colorscheme="pnxanbnsnfns11111000111" string_table="pnxanbnsnfns11111000111" />
+    <layout name="pxabnsnfns11111110111" font="Arial" controllayout="pxabnsnfns11111110111" colorscheme="pnxanbnsnfns11111000111" string_table="pnxanbnsnfns11111000111" />
+    <layout name="npxnabnsnfns11111110111" font="Arial" controllayout="npxnabnsnfns11111110111" colorscheme="pnxanbnsnfns11111000111" string_table="pnxanbnsnfns11111000111" />
+    <layout name="npnxnanbnsnfns11111110111" font="Arial" controllayout="npnxnanbnsnfns11111110111" colorscheme="pnxanbnsnfns11111000111" string_table="pnxanbnsnfns11111000111" />
+    <layout name="pxabnsnfns11111110110" font="Arial" controllayout="pxabnsnfns11111110110" colorscheme="pnxanbnsnfns11111000111" string_table="pnxanbnsnfns11111000111" />
+    <layout name="pnxanbnsnfns11111000111" font="Arial" controllayout="pnxanbnsnfns11111000111" colorscheme="pnxanbnsnfns11111000111" string_table="pnxanbnsnfns11111000111" />
+    <layout name="pnxanbnsnfns11111110111" font="Arial" controllayout="pnxanbnsnfns11111110111" colorscheme="pnxanbnsnfns11111000111" string_table="pnxanbnsnfns11111000111" />
+    <layout name="pnxanbnsnfns11111110110" font="Arial" controllayout="pnxanbnsnfns11111110110" colorscheme="pnxanbnsnfns11111000111" string_table="pnxanbnsnfns11111000111" />
+  </layouts>
+  <control_options>
+    <optiongroups>
+      <optiongroup name="sidebaroptions">
+        <options>
+          <option name="title_enabled" value="true">
+            <options>
+              <option name="title_text" value="Basic Field Tactics" />
+            </options>
+          </option>
+          <option name="logo_enabled" value="true">
+            <options>
+              <option name="logo_url" />
+              <option name="html5_logo_url" value="mobile/6VeBierUb8O.png" />
+            </options>
+          </option>
+          <option name="sidebar_enabled" value="true">
+            <options>
+              <option name="sidebarpos" value="left" />
+              <option name="closed" value="false" />
+            </options>
+          </option>
+          <optionlist name="tabs">
+            <listitems>
+              <listitem name="resources" value="true" group="linkright" />
+              <listitem name="outline" value="true" group="sidebar" />
+              <listitem name="glossary" value="true" group="sidebar" />
+              <listitem name="transcript" value="false" group="sidebar" />
+            </listitems>
+          </optionlist>
+          <option name="time_enabled" value="false">
+            <options>
+              <option name="time_format" value="none" />
+            </options>
+          </option>
+          <option name="video_enabled" value="false">
+            <options>
+              <option name="height" value="135" />
+            </options>
+          </option>
+          <option name="logoAltText" value="MONIS-LOGO-WHITE.png" />
+        </options>
+      </optiongroup>
+      <optiongroup name="menuoptions">
+        <options>
+          <option name="flow" value="restricted" />
+          <option name="wraplistitems" value="false" />
+          <option name="tooltips" value="true" />
+          <option name="autocollapse" value="true" />
+          <option name="autonumber" value="false" />
+          <option name="enableresultsicons" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="controls">
+        <options>
+          <option name="volume" value="true" />
+          <option name="seekbar" value="true">
+            <options>
+              <option name="readonly" value="false" />
+              <option name="readonlyOnce" value="false" />
+            </options>
+          </option>
+          <option name="pauseplay" value="true" />
+          <option name="replay" value="true" />
+          <option name="search" value="true" />
+          <option name="closed_captions" value="true" />
+          <option name="settings" value="true" />
+          <option name="playbackSpeedControl" value="true" />
+          <option name="fullScreenToggle" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="bottombaroptions">
+        <options>
+          <option name="bottombar_enabled" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="buttonoptions">
+        <options>
+          <option name="next" value="icontext" />
+          <option name="previous" value="icontext" />
+          <option name="submit" value="icontext" />
+        </options>
+      </optiongroup>
+      <optiongroup name="courseOptions">
+        <options>
+          <option name="thumbnailEnabled" value="true" />
+          <option name="thumbnailFillFrame" value="true" />
+          <option name="thumbnailDisplayName" value="Background Sample 3.png" />
+          <option name="thumbnailUrl" value="story_content/6gLlOFiWju6.png" />
+        </options>
+      </optiongroup>
+      <optiongroup name="ccOptions">
+        <options>
+          <option name="font" value="Arial" />
+          <option name="size" value="100" />
+          <option name="placement" value="100" />
+          <option name="backgroundColor" value="#000000FF" />
+          <option name="color" value="#FFFFFFFF" />
+        </options>
+      </optiongroup>
+    </optiongroups>
+  </control_options>
+  <control_layouts>
+    <control_layout name="npnxnanbsnfns11111110111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="true" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns11111110111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="true" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabnsnfns11111110111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="true" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns11111110111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="true" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns11111110110">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="true" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="false" />
+    </control_layout>
+    <control_layout name="pnxanbnsnfns11111000111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="true" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pnxanbnsnfns11111110111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="true" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pnxanbnsnfns11111110110">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="true" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="false" />
+    </control_layout>
+  </control_layouts>
+  <colorschemes>
+    <colorscheme name="pnxanbnsnfns11111000111">
+      <color_group name="accessibility">
+        <group_colors>
+          <color name="focus_rect">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="focus_rect_secondary">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x030303" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="HTML">
+        <group_colors>
+          <color name="htmlpage_bg_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x034B4F" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="preloader">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanel">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="title_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanelpopup">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFF0000" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bio_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="timer">
+        <group_colors>
+          <color name="duration">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3C3C3C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="elapsed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFEE347" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="stroke">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="window">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x316300" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x033F42" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4E4E4E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4E4E4E" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="20" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x068086" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="editor">
+        <group_colors>
+          <color name="slide_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="html_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x222222" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="listitem">
+        <group_colors>
+          <color name="scene_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_text">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="viewed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="lines">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="selected_hover_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="glossary">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="notes">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="resource">
+        <group_colors>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="outline">
+        <group_colors>
+          <color name="search_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2D2D2D" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="transcript">
+        <group_colors>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="div">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="tabs">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x033F42" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bottom_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="seekcontrol">
+        <group_colors>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_position">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="60" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="searchinput">
+        <group_colors>
+          <color name="text_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x292929" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x457E13" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3F8500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icon">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="outer_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_in_tab">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x545454" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="scrollarea">
+        <group_colors>
+          <color name="detailb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6AA242" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detaila">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x275000" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icons">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4B8A16" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB3B4B3" alpha="75" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB3B4B3" alpha="75" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x479901" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x366F00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="menu">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x033F42" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="generic_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="94" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="right_shadow">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+                <color rgb="0x000000" alpha="30" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x068086" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="logo">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x254B00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="checkbox">
+        <group_colors>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xAFDD82" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="check">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2BC400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5300" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="button">
+        <group_colors>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_on_dark_background">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_on_dark_background_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="base">
+        <group_colors>
+          <color name="brandhighlight">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="brandhighlight_secondary">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x068086" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="menu_shade">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x033F42" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x034B4F" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x034B4F" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slide_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x034B4F" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="overlay_message">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="85" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="control_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="settings">
+        <group_colors>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x033F42" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="panel_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="35" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x7C7C7C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_thumb_off">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xA2A2A2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_track_on">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_track_off">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="10" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_label">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="settings_border_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x068086" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="volume">
+        <group_colors>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x033F42" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2B5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2B5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x428C01" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="40" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="volume_border_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x068086" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+    </colorscheme>
+  </colorschemes>
+  <string_tables>
+    <string_table name="pnxanbnsnfns11111000111">
+      <string id="three_image_progress_audio">progress</string>
+      <string id="three_image_audio">audio</string>
+      <string id="three_image_camera_down">camera moved down</string>
+      <string id="three_image_camera_left">camera moved left</string>
+      <string id="three_image_camera_right">camera moved right</string>
+      <string id="three_image_camera_up">camera moved up</string>
+      <string id="three_image_interaction_free">free exploration mode</string>
+      <string id="three_image_interaction_guided">guided tour mode</string>
+      <string id="three_image_hotspot">hotspot</string>
+      <string id="progress_hour">hour</string>
+      <string id="progress_hours">hours</string>
+      <string id="three_image_instructions">Use the w, a, s, and d keys to move around the 360 degree image. Press the tab key to jump to interactive markers and hotspots.</string>
+      <string id="three_image_interaction">360 degree image interaction</string>
+      <string id="three_image_label">label</string>
+      <string id="three_image_marker">marker</string>
+      <string id="progress_minute">minute</string>
+      <string id="progress_minutes">minutes</string>
+      <string id="three_image_interaction_next">next</string>
+      <string id="three_image_pause_audio">pause audio</string>
+      <string id="three_image_pause_video">pause video</string>
+      <string id="three_image_play_audio">play audio</string>
+      <string id="three_image_play_video">play video</string>
+      <string id="three_image_interaction_prev">previous</string>
+      <string id="progress_second">second</string>
+      <string id="progress_seconds">seconds</string>
+      <string id="three_image_count_of_total">%count% of %total%</string>
+      <string id="acc_three_image_step_count_of_total">step %count% of %total%</string>
+      <string id="three_image_tooltip">tooltip</string>
+      <string id="three_image_total_items">%total% items</string>
+      <string id="three_image_total_item">%total% item</string>
+      <string id="three_image_progress_video">progress</string>
+      <string id="three_image_video">video</string>
+      <string id="three_image_video_volume">video volume</string>
+      <string id="acc_three_image_count_of_total_items_visited">%count% of %total% items visited</string>
+      <string id="acc_three_image_count_of_total_item_visited">%count% of %total% item visited</string>
+      <string id="three_image_count_of_total_visited">%count% of %total% visited</string>
+      <string id="accessible_text">Accessible text</string>
+      <string id="background_audio">Background audio</string>
+      <string id="keyboardshortcuts_lower">Keyboard shortcuts</string>
+      <string id="zoom_to_fit">Zoom to fit</string>
+      <string id="modern_video_settings_close">close video settings</string>
+      <string id="acc_modern_video_fullscreen">full-screen video</string>
+      <string id="modern_video_playback_settings">Video Playback Settings</string>
+      <string id="modern_video_captions_off">Off</string>
+      <string id="modern_video_captions_on">On</string>
+      <string id="modern_video_captions_label">Captions</string>
+      <string id="acc_modern_video_settings">video settings</string>
+      <string id="acc_modern_video_mute">mute video</string>
+      <string id="modern_video_normal_speed">Normal</string>
+      <string id="acc_modern_video_pause">pause video</string>
+      <string id="acc_modern_video_pip">picture-in-picture</string>
+      <string id="acc_modern_video_play">play video</string>
+      <string id="modern_video_playback_speed_title">Playback Speed</string>
+      <string id="acc_modern_video_captions">video captions</string>
+      <string id="acc_modern_video_playback_speed">playback speed</string>
+      <string id="acc_modern_video_volume">video volume</string>
+      <string id="closed_captions">Captions</string>
+      <string id="continueresponsive">Continue</string>
+      <string id="next">NEXT</string>
+      <string id="prev">PREV</string>
+      <string id="submit">SUBMIT</string>
+      <string id="playback_speed_title">Playback Speed</string>
+      <string id="playback_speed_normal">Normal</string>
+      <string id="continue">Continue</string>
+      <string id="glossary">Glossary</string>
+      <string id="terms">Terms</string>
+      <string id="action">Action</string>
+      <string id="alt_key">Alt</string>
+      <string id="ctrl_key">Ctrl</string>
+      <string id="keyboardshortcuts">Keyboard Shortcuts</string>
+      <string id="enable_keyboardshortcuts">Enable keyboard shortcuts</string>
+      <string id="shortcuthelp">List keyboard shortcuts</string>
+      <string id="mute_shortcut">Mute / unmute</string>
+      <string id="next_shortcut">Next</string>
+      <string id="playpause_shortcut">Play / pause</string>
+      <string id="previous_shortcut">Previous</string>
+      <string id="replay_shortcut">Replay</string>
+      <string id="shift_key">Shift</string>
+      <string id="shortcut">Shortcut</string>
+      <string id="submit_shortcut">Submit</string>
+      <string id="acctext_shortcut">Toggle accessible text</string>
+      <string id="background_audio_shortcut">Toggle background audio</string>
+      <string id="closedcaptions_shortcut">Toggle captions</string>
+      <string id="fullscreen_shortcut">Toggle full-screen</string>
+      <string id="togglezoom">Toggle zoom to fit</string>
+      <string id="outline">Menu</string>
+      <string id="transcript">Notes</string>
+      <string id="disabled_orientation">Please rotate your device</string>
+      <string id="resources">Resources</string>
+      <string id="restart">Restart</string>
+      <string id="resume">Resume</string>
+      <string id="close">Close</string>
+      <string id="acc_locked">locked</string>
+      <string id="acc_next">Next (Ctrl+Alt+Period)</string>
+      <string id="acc_previous">Previous (Ctrl+Alt+Comma)</string>
+      <string id="acc_search_input">search</string>
+      <string id="sidebar_toggle">Sidebar Toggle</string>
+      <string id="acc_skipnavigation">Back to top</string>
+      <string id="acc_slide_progress">slide progress</string>
+      <string id="desktop_start">Start Course</string>
+      <string id="mobile_start">Start Course</string>
+      <string id="acc_visited">visited</string>
+      <string id="clear">Clear and return to menu</string>
+      <string id="search_in">Search in:</string>
+      <string id="filter">Filter</string>
+      <string id="search">Search...</string>
+      <string id="transcript_chk">Notes</string>
+      <string id="search_results">Search Results</string>
+      <string id="slide_text_chk">Slide Text</string>
+      <string id="streaming_video_local_playback_learn_more">Learn More</string>
+      <string id="streaming_video_local_playback_republish">To watch this video, use the preview feature in Storyline 360, upload your published output to a server, publish to Review 360, or switch to static video quality.</string>
+      <string id="streaming_video_local_playback_title">Streaming video is unavailable for local playback.</string>
+      <string id="acc_cc_hide">Hide captions (Ctrl+Alt+C)</string>
+      <string id="acc_cc_show">Show captions (Ctrl+Alt+C)</string>
+      <string id="acc_enter_fullscreen">Enter full-screen (Ctrl+Alt+F)</string>
+      <string id="acc_exit_fullscreen">Exit full-screen (Ctrl+Alt+F)</string>
+      <string id="acc_mute">Mute (Ctrl+Alt+M)</string>
+      <string id="acc_next_visual">Next (Ctrl+Alt+.)</string>
+      <string id="acc_pause">Pause (Ctrl+Alt+P)</string>
+      <string id="acc_play">Play (Ctrl+Alt+P)</string>
+      <string id="acc_playback_speed">Playback speed</string>
+      <string id="acc_previous_visual">Previous (Ctrl+Alt+,)</string>
+      <string id="acc_replay">Replay (Ctrl+Alt+R)</string>
+      <string id="search_toggle">Search</string>
+      <string id="acc_settings">Settings</string>
+      <string id="acc_submit">Submit (Ctrl+Alt+S)</string>
+      <string id="acc_unmute">Unmute (Ctrl+Alt+M)</string>
+      <string id="transcript_auto_scroll">Autoscroll</string>
+      <string id="acc_window_close">Close</string>
+      <string id="acc_video_transcript_list">Transcipt</string>
+      <string id="acc_window_move">Move window</string>
+      <string id="acc_modern_video_transcript">Open</string>
+      <string id="acc_window_resize">Resize window</string>
+      <string id="video_transcript_resume_autoscroll">Resume autoscroll</string>
+      <string id="video_transcript_select_track">Select track</string>
+      <string id="transcript_show_timestamp">Show timestamps</string>
+      <string id="video_transcript_title">Transcripts</string>
+      <string id="acc_window_options">Options</string>
+    </string_table>
+  </string_tables>
+  <fonts>
+    <font name="Arial">
+      <files>
+        <file bold="true" italic="false" />
+        <file bold="false" italic="false" />
+      </files>
+    </font>
+  </fonts>
+  <sounds enabled="true" />
+  <nav_data>
+    <outline>
+      <links>
+        <slidelink slideid="_player.6Zce1O4JgWz" displaytext="BASIC FIELD TACTICS" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6Zce1O4JgWz.6N7Nueduk1P" displaytext="Welcome" expand="false" type="slide" />
+            <slidelink slideid="_player.6Zce1O4JgWz.5kjTOSJfuMS" displaytext="ACCESSIBILITY MENU" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6RRMY7qBmQJ" displaytext="ACCESSIBILITY" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6RRMY7qBmQJ.6PV1rsdOf82" displaytext="ACCESSIBILITY MENU" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5pj96HjP950" displaytext="INTRODUCTION" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.5pj96HjP950.5vabDMClU4I" displaytext="MANUAL " expand="false" type="slide" />
+            <slidelink slideid="_player.5pj96HjP950.6ZAxDGEOdYw" displaytext="LEARNING OBJECTIVES" expand="false" type="slide" />
+            <slidelink slideid="_player.5pj96HjP950.5nbxEMgVyV5" displaytext="LEARNING OBJECTIVES" expand="false" type="slide" />
+            <slidelink slideid="_player.5pj96HjP950.5f0atjiXoqs" displaytext="COURSE OUTCOME" expand="false" type="slide" />
+            <slidelink slideid="_player.5pj96HjP950.6B4StM87dXU" displaytext="COURSE OUTLINE" expand="false" type="slide" />
+            <slidelink slideid="_player.5pj96HjP950.5lZ1Wcd8AtK" displaytext="SUMMARY" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5yzREokaxyq" displaytext="MAIN MENU" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.5yzREokaxyq.5qRhA8Z7GQV" displaytext="MAIN MENU" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6rRVVknE7BO" displaytext="MODULE 1" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6rRVVknE7BO.6hSpIqrcjAQ" displaytext="Introduction to Basic Field Tactics and its Application in NIS" expand="false" type="slide" />
+            <slidelink slideid="_player.6rRVVknE7BO.6YDKJMUbXhs" displaytext="Definition of Field Tactics:" expand="false" type="slide" />
+            <slidelink slideid="_player.6rRVVknE7BO.6PbeeLk6HXP" displaytext="Importance of Field Tactics to NIS" expand="false" type="slide" />
+            <slidelink slideid="_player.6rRVVknE7BO.6IOTEbLcQUL" displaytext="Summary" expand="false" type="slide" />
+            <slidelink slideid="_player.6rRVVknE7BO.65uk050egT3" displaytext="START MODULE 1 KNOWLEDGE CHECK" expand="false" type="slide" />
+            <slidelink slideid="_player.6rRVVknE7BO.6TBzpaw7Vfb" displaytext="QUESTION 1" expand="false" type="slide" />
+            <slidelink slideid="_player.6rRVVknE7BO.5fIhhqU3sdX" displaytext="QUESTION 2" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6W6oZZBp3uN" displaytext="MODULE 2" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6W6oZZBp3uN.5pkgXoGfzJq" displaytext="Module 2: General Overview of Tasks that Require Application of Field Tactics and Techniques in Immigration Procedures" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.5ma80zhmuJi" displaytext="Definition of Patrol and Border Patrol" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.5xryX16O73N" displaytext="Patrol Procedures, Beats, and Guard Duties" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.6NUiDPhirxa" displaytext="Cordon and Search Techniques and Legal/Ethical Considerations" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.6BaVBkRskuL" displaytext="Checkpoint Duties and Requirements:" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.6TDTVDYZYGg" displaytext="Night Operations and its Advantages/Disadvantages:" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.5deIgvQBeLI" displaytext="Tracking and Tracing:" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.5lDEXBMVk55" displaytext="Watch and Sign Cutting Operations" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.668sea9Auxk" displaytext="SUMMARY" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.5dG2v7S1dVs" displaytext="START MODULE 2 KNOWLEDGE CHECK" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.5zyTKdH7yjc" displaytext="QUESTION 1" expand="false" type="slide" />
+            <slidelink slideid="_player.6W6oZZBp3uN.5qYKGSVRO8F" displaytext="QUESTION 2" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6E7vFnfkmgx" displaytext="MODULE 3" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6E7vFnfkmgx.6dXSUwCsxjK" displaytext="Module 3: Weapon Handling" expand="false" type="slide" />
+            <slidelink slideid="_player.6E7vFnfkmgx.690qa1wJ9Pa" displaytext="Identification and Description of Weapons Used by NIS" expand="false" type="slide" />
+            <slidelink slideid="_player.6E7vFnfkmgx.5ij3hI9b7mK" displaytext="Safety Precautions in Weapons Handling" expand="false" type="slide" />
+            <slidelink slideid="_player.6E7vFnfkmgx.6dBHNh1V909" displaytext="Rifle Maintenance and Management" expand="false" type="slide" />
+            <slidelink slideid="_player.6E7vFnfkmgx.6mTSrS9srD2" displaytext="Aiming, Holding, and Firing Fundamentals" expand="false" type="slide" />
+            <slidelink slideid="_player.6E7vFnfkmgx.61GfNBD7CIa" displaytext="Fire and Movement" expand="false" type="slide" />
+            <slidelink slideid="_player.6E7vFnfkmgx.6Lo0T69GvNp" displaytext="Legal and Ethical Considerations in Weapon Use" expand="false" type="slide" />
+            <slidelink slideid="_player.6E7vFnfkmgx.5fZcBYxrYLd" displaytext="Scenario-Based Training" expand="false" type="slide" />
+            <slidelink slideid="_player.6E7vFnfkmgx.5fyh3zc6p0I" displaytext="START MODULE 3 KNOWLEDGE CHECK" expand="false" type="slide" />
+            <slidelink slideid="_player.6E7vFnfkmgx.5mcfzRKsxl7" displaytext="QUESTION 1" expand="false" type="slide" />
+            <slidelink slideid="_player.6E7vFnfkmgx.6ckVkcAswtw" displaytext="QUESTION 2" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6VDqTXd7UAA" displaytext="MODULE 4" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6VDqTXd7UAA.6U9kuUYOPub" displaytext="Module 4: Basic Navigation and Map Reading" expand="false" type="slide" />
+            <slidelink slideid="_player.6VDqTXd7UAA.5ljQC8IWYZZ" displaytext="Definition and Importance of Navigation and Map Reading" expand="false" type="slide" />
+            <slidelink slideid="_player.6VDqTXd7UAA.67JUimslsdd" displaytext="Introduction to Basic Map Reading and Navigation" expand="false" type="slide" />
+            <slidelink slideid="_player.6VDqTXd7UAA.5r8Rhx6iu2e" displaytext="Land Navigation, Equipment, and Methods" expand="false" type="slide" />
+            <slidelink slideid="_player.6VDqTXd7UAA.6Q5JVYRAH5p" displaytext="Land navigation methods" expand="false" type="slide" />
+            <slidelink slideid="_player.6VDqTXd7UAA.6qaK74AoXvM" displaytext="Summary" expand="false" type="slide" />
+            <slidelink slideid="_player.6VDqTXd7UAA.6EIhjL1Qlb7" displaytext="START MODULE 4  KNOWLEDGE CHECK" expand="false" type="slide" />
+            <slidelink slideid="_player.6VDqTXd7UAA.65kRUVLgHgs" displaytext="QUESTION 1" expand="false" type="slide" />
+            <slidelink slideid="_player.6VDqTXd7UAA.6YrePritLue" displaytext="QUESTION 2" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5rwfel609gt" displaytext="MODULE 5" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5rwfel609gt.5vrN6myM5Mj" displaytext="Module 5: Basic Field Signals" expand="false" type="slide" />
+            <slidelink slideid="_player.5rwfel609gt.5VU6X8tCAQG" displaytext="Communication Skills for Field Officers" expand="false" type="slide" />
+            <slidelink slideid="_player.5rwfel609gt.6WvoEVTC9Kd" displaytext="Importance of Field Signals:" expand="false" type="slide" />
+            <slidelink slideid="_player.5rwfel609gt.5xchxgDQrLI" displaytext="Types of Field Signals" expand="false" type="slide" />
+            <slidelink slideid="_player.5rwfel609gt.6Ed3Bgtcwrg" displaytext="Communication Protocols in Immigration Operations" expand="false" type="slide" />
+            <slidelink slideid="_player.5rwfel609gt.65Xyl1HXj4R" displaytext="Summary" expand="false" type="slide" />
+            <slidelink slideid="_player.5rwfel609gt.6nxpxOJrrGq" displaytext="START MODULE 5 KNOWLEDGE CHECK" expand="false" type="slide" />
+            <slidelink slideid="_player.5rwfel609gt.6nL7cG5k563" displaytext="QUESTION 1" expand="false" type="slide" />
+            <slidelink slideid="_player.5rwfel609gt.5ijBgv0VUZt" displaytext="QUESTION 2" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5yGJgIdMi2v" displaytext="MODULE 6" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.5yGJgIdMi2v.6gFI5atN1Wi" displaytext="Module 6: General Overview of The Legal and Ethical Considerations in Carrying Out Field Tactics Operations" expand="false" type="slide" />
+            <slidelink slideid="_player.5yGJgIdMi2v.5ZXzm7PCdia" displaytext="Compliance with Laws" expand="false" type="slide" />
+            <slidelink slideid="_player.5yGJgIdMi2v.6Q1xMbvl4Qh" displaytext="Ethical Considerations:" expand="false" type="slide" />
+            <slidelink slideid="_player.5yGJgIdMi2v.5eSPQgZYHFP" displaytext="Summary" expand="false" type="slide" />
+            <slidelink slideid="_player.5yGJgIdMi2v.6GiIANMDyqz" displaytext="START MODULE 6 KNOWLEDGE CHECK" expand="false" type="slide" />
+            <slidelink slideid="_player.5yGJgIdMi2v.6QSP1nRO8Ot" displaytext="QUESTION 1" expand="false" type="slide" />
+            <slidelink slideid="_player.5yGJgIdMi2v.67VlxegS31l" displaytext="QUESTION 2" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6GC0cVQzfFs" displaytext="FINAL ASSESSMENT" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.6GC0cVQzfFs.6e5ghXGfpnp" displaytext="FINAL ASSESSMENT" expand="false" type="slide" />
+            <slidelink slideid="_player.6GC0cVQzfFs.5hQgLkinveI" displaytext="Draw from FINAL ASSESSMENT" expand="false" type="slide" />
+            <slidelink slideid="_player.6GC0cVQzfFs.6dKJGI7fgrV" displaytext="EXIT" expand="false" type="slide" />
+            <slidelink slideid="_player.6GC0cVQzfFs.5Ysk0DOOTxj" displaytext="OUTRO" expand="false" type="slide" />
+          </links>
+        </slidelink>
+      </links>
+    </outline>
+    <search>
+      <slidetext slideid="6Zce1O4JgWz.6N7Nueduk1P" slidebank="false" type="slide">    click the start button to begin the course.  basic field tactics    start     start     start     start     start     start    </slidetext>
+      <slidetext slideid="6Zce1O4JgWz.5kjTOSJfuMS" slidebank="false" type="slide">course length : 30 minutes select an icon below to choose between a normal course or an accessibility course:          accessibility course accessibility course accessibility course accessibility course         normal course normal course normal course normal course</slidetext>
+      <slidetext slideid="5pj96HjP950.5vabDMClU4I" slidebank="false" type="slide">click next to continue  tip – press “shift” + “?” to access more keyboard shortcuts           resources resources resources        keyboard shortcuts keyboard shortcuts keyboard shortcuts        menu bar menu bar menu bar        main menu main menu main menu manual select each icon to view its manual:</slidetext>
+      <slidetext slideid="5pj96HjP950.6ZAxDGEOdYw" slidebank="false" type="slide"> to impart knowledge of weapon handling, safety measures, and marksmanship principles to provide an understanding of the various tasks that require the application of field tactics in immigration procedures. to teach participants the principles of basic field tactics and their application in carrying out field operations in immigration duties. the following are the learning objectives of the basic field tactics course: learning objectives   </slidetext>
+      <slidetext slideid="5pj96HjP950.5nbxEMgVyV5" slidebank="false" type="slide"> to educate participants on basic navigation and map reading for effective border control and surveillance to introduce participants to field signals and communication protocols used in field operations to instill a strong understanding of legal and ethical considerations in carrying out field tactics operations the following are the learning objectives of the basic field tactics course: learning objectives    click next to continue</slidetext>
+      <slidetext slideid="5pj96HjP950.5f0atjiXoqs" slidebank="false" type="slide">at the end of the course, participants should be able to apply the skills acquired in carrying out field operations in real-life immigration duties, ensuring the integrity of nigeria's borders, preventing irregular migration, and combating transnational crimes effectively and ethically. course outcome click next to continue</slidetext>
+      <slidetext slideid="5pj96HjP950.6B4StM87dXU" slidebank="false" type="slide">module 6: general overview of the legal and ethical considerations in carrying out field tactics operations compliance with laws, including international, federal, and immigration laws ethical considerations including respect for human rights, non-discrimination, and professionalism module 5: basic field signals introduction to communication skills for field officers importance of field signals types of field signals communication protocols module 4: basic navigation and map reading definition and importance of navigation and map reading introduction to basic map reading and navigation land navigation equipment and methods module 3: weapon handling identification and description of weapons used by nis safety precautions in weapons handling rifle maintenance and management aiming, holding, and firing fundamentals fire and movement techniques legal and ethical considerations in weapon use scenario-based training module 2: general overview of tasks that require application of field tactics and techniques in immigration procedures definition of patrol and border patrol patrol procedures, beats, and guard duties cordon and search techniques and legal/ethical considerations checkpoint duties and requirements night operations and its advantages/disadvantages tracking and tracing watch and sign cutting operations module 1: introduction to basic field tactics and its application in nis definition of field tactics and its importance to nis application of field tactics in immigration procedures and duties     6 6 6 6 module module module module module module      5 5 5 5     4 4 4 4     3 3 3 3     2 2 2 2     1 1 1 1  select the numbers below to learn more about the modules. the basic field tactics course shall cover the following modules: course outline</slidetext>
+      <slidetext slideid="5pj96HjP950.5lZ1Wcd8AtK" slidebank="false" type="slide">summary   the basic field tactics course equips participants with essential skills and knowledge to effectively perform field operations in immigration duties.  topics covered include the principles of field tactics, specific tasks requiring field tactics application, weapon handling, navigation, field signals, and legal/ethical considerations.  by the end of the course, participants will be prepared to execute their immigration duties with competence and integrity.</slidetext>
+      <slidetext slideid="5yzREokaxyq.5qRhA8Z7GQV" slidebank="false" type="slide">        we have come to the end of the course select the icon below to start the final assessment.  module 1 module 1 module 1: introduction to basic field tactics and its application in nis module 1 module 1  module 1 module 1 module 2 module 2 module 2: general overview of tasks that require application of field tactics and techniques in immigration procedures module 2 module 2  module 2 module 2 module 3 module 3 module 3: weapon handling module 3 module 3  module 3 module 3 module 4 module 4 module 4: basic navigation and map reading module 4 module 4  module 4 module 4 module 6 module 6 module 6: general overview of the legal and ethical considerations in carrying out field tactics operations module 6 module 6  module 6 module 6 module 5 module 5 module 5: basic field signals module 5 module 5  module 5 module 5  main menu select an icon to begin a module       </slidetext>
+      <slidetext slideid="6rRVVknE7BO.6hSpIqrcjAQ" slidebank="false" type="slide"> module 1:  introduction to basic field tactics and its application in nis</slidetext>
+      <slidetext slideid="6rRVVknE7BO.6YDKJMUbXhs" slidebank="false" type="slide">definition of field tactics: field tactics refer to the set of skills, strategies, and techniques used by law enforcement officers, military personnel, and other security professionals to operate effectively and safely in the field.  these tactics are essential for carrying out various field operations efficiently while maintaining the safety of personnel and achieving mission objectives.  definition</slidetext>
+      <slidetext slideid="6rRVVknE7BO.6PbeeLk6HXP" slidebank="false" type="slide"> coordination with other agencies nis often collaborates with other law enforcement agencies in joint operations, especially along the border. field tactics promote effective communication and coordination among agencies, enhancing the overall effectiveness of operations. back   preventing irregular migration irregular migration poses a significant challenge to nis. field tactics enable officers to identify and intercept irregular migrants, thereby reducing the risk of unauthorized entry into the country. back next   facilitating legitimate travel and trade nis plays a role in facilitating legitimate travel and trade. field tactics help ensure that all necessary procedures and regulations are followed, minimizing delays for travelers and trade while maintaining security. back next   intelligence gathering and investigation immigration operations often involve gathering intelligence and conducting investigations to combat transnational crimes, such as human trafficking, drug smuggling, and terrorism. field tactics aid officers in collecting and analyzing information, ensuring the success of these critical activities. back next   escort duties when escorting detainees or individuals in need of protection, immigration officers must maintain control and security throughout the journey. field tactics help officers manage and secure their escorts effectively. back next   interception and checkpoint procedures immigration officers set up checkpoints at strategic locations to inspect travelers and vehicles, especially at border crossings. field tactics ensure that these checkpoints operate efficiently, allowing officers to identify and apprehend individuals who violate immigration laws or pose a threat to national security. back next   cordon and search operations field tactics are used during cordon and search operations to secure a location and search for weapons, insurgents, or irregular migrants. these operations require precise planning, coordination, and execution, which are facilitated by field tactics. back next   border patrol and surveillance nis personnel often conduct border patrols to monitor and secure the country's borders. field tactics are vital for effectively patrolling vast and diverse border areas, where threats such as irregular migration, drug smuggling, and terrorism are prevalent. these tactics help immigration officers detect and respond to security breaches swiftly. back next  importance of field tactics to nis the nigeria immigration service (nis) is entrusted with critical responsibilities related to securing the country's borders, regulating immigration, and ensuring national security.  therefore, the importance of field tactics to nis cannot be overstated. here's an elaboration on why field tactics are crucial for nis: next </slidetext>
+      <slidetext slideid="6rRVVknE7BO.6IOTEbLcQUL" slidebank="false" type="slide">summary in summary, field tactics are essential for the nigeria immigration service to fulfill its duties of border security, immigration regulation, and national security.  these tactics ensure that officers can operate efficiently and respond effectively to various challenges and threats encountered during immigration procedures and duties.  mastery of field tactics empowers nis personnel to protect the country's borders, prevent irregular migration, and combat transnational crimes while upholding legal and ethical standards.</slidetext>
+      <slidetext slideid="6rRVVknE7BO.65uk050egT3" slidebank="false" type="slide">        end of module 1 select the icon below to start module 1 knowledge check</slidetext>
+      <slidetext slideid="6rRVVknE7BO.6TBzpaw7Vfb" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  to secure borders and prevent unauthorized entry incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 1 knowledge check question 1 what is the primary purpose of field tactics in the nigeria immigration service (nis)?   select your choice:  to facilitate international trade to facilitate international trade to facilitate international trade to facilitate international trade to facilitate international trade to facilitate international trade to secure borders and prevent unauthorized entry to secure borders and prevent unauthorized entry to secure borders and prevent unauthorized entry to secure borders and prevent unauthorized entry to secure borders and prevent unauthorized entry to secure borders and prevent unauthorized entry to manage airport operations to manage airport operations to manage airport operations to manage airport operations to manage airport operations to manage airport operations a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6rRVVknE7BO.5fIhhqU3sdX" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  border surveillance and patrol incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 1 knowledge check question 2 which of the following tasks is enhanced by the use of field tactics in nis operations? select your choice:    select submit to continue. granting visas to foreign nationals granting visas to foreign nationals granting visas to foreign nationals granting visas to foreign nationals granting visas to foreign nationals granting visas to foreign nationals processing citizenship applications processing citizenship applications processing citizenship applications processing citizenship applications processing citizenship applications processing citizenship applications border surveillance and patrol border surveillance and patrol border surveillance and patrol border surveillance and patrol border surveillance and patrol border surveillance and patrol   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6W6oZZBp3uN.5pkgXoGfzJq" slidebank="false" type="slide"> module 2:  general overview of tasks that require application of field tactics and techniques in immigration procedures</slidetext>
+      <slidetext slideid="6W6oZZBp3uN.5ma80zhmuJi" slidebank="false" type="slide"> border patrol is a specialized form of patrol conducted by immigration officers along national borders, including land, marine, and air boundaries. the primary objective of border patrol is to maintain socio-economic and political security by preventing unauthorized entry, irregular migration, and transnational crimes like smuggling, drug trafficking, and terrorism. it involves the surveillance and monitoring of border areas to ensure the integrity of the country's borders. patrol is a fundamental field tactic that involves law enforcement officers, including immigration personnel, conducting rounds or circuits within designated or assigned areas to achieve specific objectives.  these objectives typically include monitoring, surveillance, providing security, collecting intelligence, and maintaining a visible presence to deter criminal activities.   click on each of the buttons to learn on their definitions.       definition of patrol and border patrol patrol patrol patrol patrol patrol patrol border patrol border patrol border patrol border patrol border patrol border patrol</slidetext>
+      <slidetext slideid="6W6oZZBp3uN.5xryX16O73N" slidebank="false" type="slide">patrol procedures, beats, and guard duties patrol procedures: patrol procedures encompass the systematic steps followed by immigration officers during their rounds or circuits.  these procedures ensure effective and safe field operations. key elements of patrol procedures include:  aims of patrol:  defining the specific objectives of the patrol, such as preventing illegal border crossings or detecting suspicious activities. 1  classifications of patrol:  identifying different types of patrols, such as foot patrol, vehicle patrol, or marine patrol, depending on the terrain and mission requirements. 2  beats and guard duties:  designating patrol routes or areas of responsibility (beats) and performing guard duties to protect specific locations or assets. 3  types of beats:  differentiating between beats based on their characteristics, such as urban beats in cities or rural beats in remote border regions. 4  driving pursuits:  conducting vehicle pursuits when necessary to apprehend suspects or maintain control over a situation. 5</slidetext>
+      <slidetext slideid="6W6oZZBp3uN.6NUiDPhirxa" slidebank="false" type="slide">cordon and search techniques and legal/ethical considerations  cordon and search: cordon and search is a tactical procedure used to secure a location or premises by forming a perimeter (cordon) around it and conducting a systematic search for weapons, insurgents, or irregular migrants. it is a critical operation for immigration officers and involves the following elements:  cordon and search involves the following elements: types of cordons:  differentiating between types of cordons, such as inner and outer cordons, to control access and egress points effectively.  requirements for cordon: outlining the prerequisites for establishing a cordon, including sufficient personnel, resources, and communication equipment.  legal/ethical considerations:  emphasizing the importance of conducting cordon and search operations within the bounds of the law and ethical principles. this includes respecting the rights of individuals, ensuring informed consent, and avoiding unnecessary use of force. </slidetext>
+      <slidetext slideid="6W6oZZBp3uN.6BaVBkRskuL" slidebank="false" type="slide">checkpoint duties and requirements:  checkpoint duties: immigration officers often set up checkpoints at strategic locations, such as border crossings or highways, to inspect travelers and vehicles. checkpoint duties aim to verify documentation, prevent illegal entry, and detect any violations of immigration laws. key aspects of checkpoint duties include: reason for mounting checkpoints: clearly defining the objectives of checkpoint operations, such as verifying travel documents, inspecting cargo, or deterring human trafficking. types of checkpoints: identifying different types of checkpoints, such as primary and secondary checkpoints, based on their functions and locations. staff composition and duties at checkpoints: specifying the roles and responsibilities of checkpoint personnel, including officers inspecting documents, conducting searches, and managing traffic flow. requirements for checkpoint operation: outlining the essential requirements, such as signage, communication equipment, and standardized procedures, to ensure checkpoint efficiency and effectiveness.</slidetext>
+      <slidetext slideid="6W6oZZBp3uN.6TDTVDYZYGg" slidebank="false" type="slide">night operations and its advantages/disadvantages:  night operations: night operations involve conducting field tactics and activities during nighttime or low-light conditions. this tactical approach has both advantages and disadvantages: mode of movement in night operations: teaching officers how to move stealthily and safely in darkness using night-vision equipment or other specialized tools. advantages: highlighting the advantages of night operations, such as reduced visibility for potential threats, surprise tactics, and enhanced cover and concealment. disadvantages: acknowledging the disadvantages, such as reduced visibility for officers, potential for friendly fire incidents, and increased reliance on technology for navigation and target identification.</slidetext>
+      <slidetext slideid="6W6oZZBp3uN.5deIgvQBeLI" slidebank="false" type="slide">tracking and tracing:  equipment: familiarizing officers with tracking equipment, such as gps devices, binoculars, or tracking dogs, to enhance effectiveness. techniques: teaching officers how to follow footprints, tire tracks, or other physical signs left by individuals or vehicles. tracking and tracing involve the systematic pursuit and identification of individuals, objects, or activities in the field. immigration officers may employ these tactics to locate irregular migrants, smugglers, or individuals involved in criminal activities. training in tracking and tracing includes:</slidetext>
+      <slidetext slideid="6W6oZZBp3uN.5lDEXBMVk55" slidebank="false" type="slide">watch and sign cutting operations cutting procedures: demonstrating safe and effective techniques for disrupting these pathways to prevent further use. identification: recognizing signs and tracks left by individuals crossing borders illegally. this tactic involves locating and cutting illegal pathways or signs used by irregular migrants or criminals to navigate border areas. training includes:</slidetext>
+      <slidetext slideid="6W6oZZBp3uN.668sea9Auxk" slidebank="false" type="slide">  these field tactics and techniques are essential for immigration officers to carry out their duties effectively, ensuring border security, preventing illegal immigration, and addressing transnational crimes while adhering to legal and ethical standards. in summary continue continue continue select continue to proceed to a quiz on this module.</slidetext>
+      <slidetext slideid="6W6oZZBp3uN.5dG2v7S1dVs" slidebank="false" type="slide">        this is the area to place your text content. perhaps place a continue link here.  major point end of module 2 select the icon below to start module 2 knowledge check</slidetext>
+      <slidetext slideid="6W6oZZBp3uN.5zyTKdH7yjc" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  to prevent irregular migration and criminal activities incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 2 knowledge check question 1 what is the main objective of a border patrol?   select your choice:  to maintain economic stability to maintain economic stability to maintain economic stability to maintain economic stability to maintain economic stability to maintain economic stability to prevent irregular migration and criminal activities to prevent irregular migration and criminal activities to prevent irregular migration and criminal activities to prevent irregular migration and criminal activities to prevent irregular migration and criminal activities to prevent irregular migration and criminal activities to monitor wildlife along the borders to monitor wildlife along the borders to monitor wildlife along the borders to monitor wildlife along the borders to monitor wildlife along the borders to monitor wildlife along the borders a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6W6oZZBp3uN.5qYKGSVRO8F" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  cordon and search operation incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 2 knowledge check question 2 which type of operation involves securing an area and conducting a systematic search?   select your choice:  surveillance operation surveillance operation surveillance operation surveillance operation surveillance operation surveillance operation cordon and search operation cordon and search operation cordon and search operation cordon and search operation cordon and search operation cordon and search operation routine checkpoint operation routine checkpoint operation routine checkpoint operation routine checkpoint operation routine checkpoint operation routine checkpoint operation a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6E7vFnfkmgx.6dXSUwCsxjK" slidebank="false" type="slide"> module 3: weapon handling</slidetext>
+      <slidetext slideid="6E7vFnfkmgx.690qa1wJ9Pa" slidebank="false" type="slide">click next to continue identification and description of weapons used by nis: identification and description of weapons used by the nigeria immigration service (nis) are crucial components of field tactics training. understanding the firearms and equipment at their disposal enables officers to use them effectively and safely.  the nis employs various weapons, and some of the commonly used ones include:  g-3 rifle: the g-3 rifle is a selective-fire automatic rifle known for its accuracy and reliability. it is often used for long-range engagements. ak-47 rifle: the ak-47 is a widely recognized and versatile assault rifle, known for its durability and adaptability to various conditions. galil rifle:  the galil is another assault rifle known for its reliability, often used by security forces worldwide. tavor x95: the tavor x95 is a modern bullpup-style rifle designed for close-quarters combat, known for its compactness and maneuverability. fn lar:  the fn lar is a semi-automatic rifle used for accurate long-range shooting. ar 70:  the ar 70 is a selective-fire rifle known for its versatility and accuracy. hp pistol:  handguns like the hp (high power) pistol are used for personal defense and close-quarters combat</slidetext>
+      <slidetext slideid="6E7vFnfkmgx.5ij3hI9b7mK" slidebank="false" type="slide">click next to continue safety precautions in weapons handling safety is paramount when handling firearms. nis officers are taught a set of safety precautions to ensure accidents and mishandling are minimized: safety measures while handling rifles:  officers should always treat firearms as if they are loaded, keeping the muzzle pointed in a safe direction, and their fingers off the trigger until ready to fire.   safe handling of weapons without magazines fitted:  officers are trained to clear the chamber and ensure firearms are in a safe condition before cleaning, storing, or transporting them.</slidetext>
+      <slidetext slideid="6E7vFnfkmgx.6dBHNh1V909" slidebank="false" type="slide">click next to continue rifle maintenance and management rifles are essential tools for immigration officers, and their reliability is critical.   maintenance and management include the following aspects: preparation for stripping: officers are trained on how to prepare a rifle for disassembly, ensuring safety and efficiency. stripping the arms: this involves taking apart the rifle to clean, inspect, and maintain its components. inner parts of the arms: detailed understanding of the internal parts of the rifle, including springs, bolts, and barrels. cleaning materials and procedures: familiarity with cleaning solvents, brushes, and techniques to ensure the rifle remains in optimal condition. assembling the arms: proper reassembly of the rifle after cleaning and maintenance. magazine filling, sight setting, loading, and unloading: training in loading and unloading magazines, adjusting sights for accuracy, and the safe handling of loaded firearms.</slidetext>
+      <slidetext slideid="6E7vFnfkmgx.6mTSrS9srD2" slidebank="false" type="slide">click next to continue aiming, holding, and firing fundamentals  aiming and firing fundamentals are essential for accurate and controlled shooting: marksmanship principles:  officers learn marksmanship principles, including sight alignment, sight picture, breath control, trigger control, and follow-through. aiming at the target:  techniques for aiming accurately at different distances and under various conditions are taught. firing from different positions:  officers practice firing from lying, kneeling, sitting, and standing positions to adapt to different tactical situations</slidetext>
+      <slidetext slideid="6E7vFnfkmgx.61GfNBD7CIa" slidebank="false" type="slide"> fire and movement  fire and movement techniques are crucial for maneuvering during confrontations: fire control and suppressive fire: officers learn how to control their fire and use suppressive fire to keep adversaries pinned down. advance and maneuvering: techniques for advancing while maintaining cover and concealment. cover and concealment: understanding the difference between cover (protection from bullets) and concealment (hiding from view) and how to use them effectively. assault: training on conducting assaults on positions while minimizing risks to officers and achieving mission objectives. roles of leadership: leadership roles and responsibilities in fire and movement scenarios are explained and practiced. click next to continue</slidetext>
+      <slidetext slideid="6E7vFnfkmgx.6Lo0T69GvNp" slidebank="false" type="slide">click next to continue legal and ethical considerations in weapon use nis officers are educated about the legal and ethical aspects of using weapons: implications of using deadly force:  understanding the consequences and legal implications of using deadly force, whether with lethal or less-lethal weapons. </slidetext>
+      <slidetext slideid="6E7vFnfkmgx.5fZcBYxrYLd" slidebank="false" type="slide">click next to continue scenario-based training scenario-based training involves practical exercises that simulate real-life situations.  these scenarios help officers apply their knowledge and skills in a controlled environment, allowing them to: practice decision-making under pressure improve their tactical awareness. enhance teamwork and communication. evaluate their ability to respond to various threats and challenges. scenario-based training reinforces the importance of safety, effective weapon handling, and adherence to legal and ethical standards while facing realistic and dynamic scenarios that immigration officers may encounter in the field.</slidetext>
+      <slidetext slideid="6E7vFnfkmgx.5fyh3zc6p0I" slidebank="false" type="slide">        end of module 3 select the icon below to start module 3 knowledge check</slidetext>
+      <slidetext slideid="6E7vFnfkmgx.5mcfzRKsxl7" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  to develop accurate shooting skills incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 3 knowledge check question 1 what is the main purpose of marksmanship training in the nis?   select your choice:  to dismantle and assemble weapons to dismantle and assemble weapons to dismantle and assemble weapons to dismantle and assemble weapons to dismantle and assemble weapons to dismantle and assemble weapons to develop accurate shooting skills to develop accurate shooting skills to develop accurate shooting skills to develop accurate shooting skills to develop accurate shooting skills to develop accurate shooting skills to handle firearms safely in storage to handle firearms safely in storage to handle firearms safely in storage to handle firearms safely in storage to handle firearms safely in storage to handle firearms safely in storage a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6E7vFnfkmgx.6ckVkcAswtw" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  always keep your weapon pointed at a safe direction incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 3 knowledge check question 2 what is one of the critical safety rules for weapon handling?   select your choice:  always keep your weapon pointed at a safe direction always keep your weapon pointed at a safe direction always keep your weapon pointed at a safe direction always keep your weapon pointed at a safe direction always keep your weapon pointed at a safe direction always keep your weapon pointed at a safe direction engage in weapon maintenance without safety checks engage in weapon maintenance without safety checks engage in weapon maintenance without safety checks engage in weapon maintenance without safety checks engage in weapon maintenance without safety checks engage in weapon maintenance without safety checks use the weapon only at checkpoints use the weapon only at checkpoints use the weapon only at checkpoints use the weapon only at checkpoints use the weapon only at checkpoints use the weapon only at checkpoints a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6VDqTXd7UAA.6U9kuUYOPub" slidebank="false" type="slide"> module 4:  basic navigation and map reading</slidetext>
+      <slidetext slideid="6VDqTXd7UAA.5ljQC8IWYZZ" slidebank="false" type="slide">click next to continue definition and importance of navigation and map reading:  definition of navigation and map reading:  navigation is the process of determining one's location and planning a route to a destination, while map reading is the skill of interpreting and navigating using maps.  in the context of immigration operations, navigation and map reading are essential for the following reasons: route identification in border control:  immigration officers need to identify and understand the layout of border areas, including authorized entry and exit points and likely unauthorized crossing areas.  map reading helps them plan and execute patrols and surveillance effectively. identification of entry and exit points:  knowing the authorized entry and exit points is critical for regulating immigration and preventing illegal border crossings. map reading enables officers to monitor and secure these points. surveillance and monitoring:  maps provide officers with an overview of the terrain, allowing them to plan surveillance operations and monitor areas where irregular migration or criminal activities are likely. resource allocation:  understanding the geography helps in allocating resources efficiently. officers can deploy personnel and equipment to areas with higher risks or vulnerabilities. response to emergencies (rapid response squad - rrs):  in emergency situations, such as border breaches or illegal crossings, navigation and map reading skills enable officers to respond swiftly and effectively to mitigate threats. coordination with other security agencies during joint operations: when collaborating with other law enforcement agencies in joint operations, officers need to navigate the field efficiently and communicate their positions accurately. map reading ensures seamless coordination.</slidetext>
+      <slidetext slideid="6VDqTXd7UAA.67JUimslsdd" slidebank="false" type="slide"> types and functions of maps:  officers are introduced to different types of maps, such as topographic maps, road maps, and aerial imagery. they learn the functions of each type, such as identifying terrain features, roads, landmarks, and border areas. map scale and how to use:  understanding map scale is crucial for accurate navigation. officers learn how to read scale ratios and use them to estimate distances and determine the size of areas on the map. conventional signs and symbols used in maps:  maps use symbols and signs to represent various features. officers become familiar with these symbols, including those indicating roads, rivers, mountains, and buildings, to interpret maps accurately. orienting a map:  map orientation involves aligning the map with the actual terrain to ensure that the directions on the map correspond to the directions in the field. officers learn techniques for map orientation using compasses or landmarks. introduction to basic map reading and navigation:</slidetext>
+      <slidetext slideid="6VDqTXd7UAA.5r8Rhx6iu2e" slidebank="false" type="slide"> introduction to the operation and application of compass:  a compass is a fundamental navigation tool. officers receive training on the proper use of a compass, including how to determine direction, follow a bearing, and calculate azimuths.  introduction to the operation and application of global positioning system (gps):  gps devices provide accurate location data. officers learn how to operate gps units to determine their precise location, track movement, and navigate to specific coordinates. land navigation, equipment, and methods:</slidetext>
+      <slidetext slideid="6VDqTXd7UAA.6Q5JVYRAH5p" slidebank="false" type="slide"> land navigation methods include: dead reckoning: estimating one's position based on a previously known location and estimated distance and direction traveled. pacing and distance measurement: using a consistent stride or pacing technique to estimate distances traveled on the ground. terrain association: relating terrain features visible on the map to those observed in the field to determine location. route planning and execution: developing a route plan on the map, including checkpoints and navigation aids, and executing the plan while monitoring progress. night navigation: navigating during low-light conditions using techniques like dead reckoning, terrain association, and the use of night-vision equipment. cross-country navigation: navigating off established roads and trails, particularly in rugged or remote terrain. land navigation, equipment, and methods:</slidetext>
+      <slidetext slideid="6VDqTXd7UAA.6qaK74AoXvM" slidebank="false" type="slide"> by mastering navigation and map reading skills and understanding the importance of these techniques in immigration operations, officers can effectively carry out their duties related to border control, surveillance, and response to security threats while ensuring the integrity of nigeria's borders. summary</slidetext>
+      <slidetext slideid="6VDqTXd7UAA.6EIhjL1Qlb7" slidebank="false" type="slide">        end of module 4 select the icon below to start module 4 knowledge check</slidetext>
+      <slidetext slideid="6VDqTXd7UAA.65kRUVLgHgs" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  it helps officers navigate unfamiliar areas effectively incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 4 knowledge check question 1 why is map reading an essential skill in immigration operations?   select your choice:  it helps officers navigate unfamiliar areas effectively it helps officers navigate unfamiliar areas effectively it helps officers navigate unfamiliar areas effectively it helps officers navigate unfamiliar areas effectively it helps officers navigate unfamiliar areas effectively it helps officers navigate unfamiliar areas effectively it ensures accurate report filing it ensures accurate report filing it ensures accurate report filing it ensures accurate report filing it ensures accurate report filing it ensures accurate report filing it assists in office management tasks it assists in office management tasks it assists in office management tasks it assists in office management tasks it assists in office management tasks it assists in office management tasks a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6VDqTXd7UAA.6YrePritLue" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  compass incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 4 knowledge check question 2 which tool is primarily used for direction-finding in field navigation?   select your choice:  map scale map scale map scale map scale map scale map scale compass compass compass compass compass compass radio radio radio radio radio radio a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5yGJgIdMi2v.6gFI5atN1Wi" slidebank="false" type="slide"> module 6:  general overview of the legal and ethical considerations in carrying out field tactics operations</slidetext>
+      <slidetext slideid="5yGJgIdMi2v.5ZXzm7PCdia" slidebank="false" type="slide">officers must be well-versed in immigration laws specific to their country. this includes knowledge of visa requirements, entry and exit procedures, asylum processes, and the rights and responsibilities of both migrants and immigration authorities.  immigration operations are subject to federal laws and regulations that govern border security, immigration enforcement, and customs procedures. officers must understand and follow these laws, such as the immigration act of 2015 in the context of nigeria, which outlines the powers and responsibilities of the nigeria immigration service (nis).  immigration officers must operate in compliance with international laws and agreements related to border control, immigration, and human rights. this includes adhering to treaties and conventions such as the united nations convention relating to the status of refugees and the convention on the rights of the child. officers should be aware of their country's obligations under these international agreements  compliance with laws: international laws international laws international laws international laws international laws international laws federal laws federal laws federal laws federal laws federal laws federal laws immigration laws immigration laws immigration laws immigration laws immigration laws immigration laws  click on the buttons above to learn more click on each buttons to learn more</slidetext>
+      <slidetext slideid="5yGJgIdMi2v.6Q1xMbvl4Qh" slidebank="false" type="slide">ethical considerations:  respect for human rights: immigration officers must uphold and protect the human rights of all individuals they encounter, regardless of their immigration status. this includes respecting the right to life, liberty, and security of the person, as well as ensuring due process and fair treatment. non-discrimination: officers should not discriminate against individuals based on factors such as race, religion, nationality, gender, sexual orientation, or political beliefs. non-discrimination is a fundamental principle of human rights and should guide all interactions with migrants and other individuals. informed consent: officers must obtain informed consent from individuals when conducting searches, interviews, or any actions that may affect their rights or privacy. this means that individuals should be fully aware of the purpose and consequences of any actions taken by immigration authorities. professionalism: immigration officers should conduct themselves professionally at all times. this includes maintaining a respectful and courteous demeanor, following established procedures, and avoiding the use of excessive force or coercion. professionalism contributes to maintaining public trust and the credibility of immigration agencies. transparency and accountability: officers should operate transparently, providing information to individuals about their rights and responsibilities. additionally, they must be accountable for their actions, ensuring that any use of force or authority is lawful and justified. protection of vulnerable populations: special attention should be given to vulnerable populations, such as children, refugees, asylum seekers, and victims of human trafficking. officers must ensure that their rights and needs are protected, and they should be treated with sensitivity and care. conflict resolution: officers should be trained in conflict resolution techniques to de-escalate situations peacefully. this is particularly important when dealing with individuals who may be frustrated, anxious, or in distress due to their immigration status. safeguarding personal data:  officers should handle personal and sensitive information with care, ensuring that it is stored and processed in accordance with data protection laws. unauthorized access to or sharing of personal data is prohibited. accountability for violations:  in cases where violations of laws or ethical standards occur, officers should be subject to appropriate disciplinary measures, investigations, and legal actions, if necessary, to ensure accountability</slidetext>
+      <slidetext slideid="5yGJgIdMi2v.5eSPQgZYHFP" slidebank="false" type="slide">by emphasizing compliance with laws and ethical considerations, immigration officers can carry out their duties while upholding the principles of justice, fairness, and respect for human rights.  this approach not only ensures the protection of migrants and individuals' rights but also enhances the credibility and effectiveness of immigration agencies in fulfilling their critical responsibilities. in summary</slidetext>
+      <slidetext slideid="5yGJgIdMi2v.6GiIANMDyqz" slidebank="false" type="slide">        end of module 6 select the icon below to start module 6 knowledge check</slidetext>
+      <slidetext slideid="5yGJgIdMi2v.6QSP1nRO8Ot" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  respect for human rights incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 6 knowledge check question 1 which of the following is an ethical principle to observe during immigration field operations?   select your choice:  respect for human rights respect for human rights respect for human rights respect for human rights respect for human rights respect for human rights gathering intelligence on local businesses gathering intelligence on local businesses gathering intelligence on local businesses gathering intelligence on local businesses gathering intelligence on local businesses gathering intelligence on local businesses maximizing profit from border control maximizing profit from border control maximizing profit from border control maximizing profit from border control maximizing profit from border control maximizing profit from border control a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5yGJgIdMi2v.67VlxegS31l" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  international and immigration laws incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 6 knowledge check question 2 what law must immigration officers comply with during field operations?   select your choice:  local business laws local business laws local business laws local business laws local business laws local business laws international and immigration laws international and immigration laws international and immigration laws international and immigration laws international and immigration laws international and immigration laws trade laws trade laws trade laws trade laws trade laws trade laws a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5rwfel609gt.5vrN6myM5Mj" slidebank="false" type="slide"> module 5:  basic field signals </slidetext>
+      <slidetext slideid="5rwfel609gt.5VU6X8tCAQG" slidebank="false" type="slide">officers should be proficient in using communication devices like radios, cell phones, and other electronic equipment.  this includes understanding frequency channels, call signs, and encryption protocols.  non-verbal cues, such as hand signals, facial expressions, and body language, can convey critical information silently in situations where verbal communication may compromise operational security.  field officers should actively listen to their team members and superiors, acknowledging receipt of information and seeking clarification when necessary.  this helps prevent misunderstandings and promotes teamwork.  officers must articulate information clearly and concisely, using standardized terminology and codes when applicable.  this ensures that messages are easily understood and minimizes the risk of miscommunication.  communication skills for field officers: clear verbal communication clear verbal communication clear verbal communication clear verbal communication clear verbal communication clear verbal communication active listening  active listening  active listening  active listening  active listening  active listening  non-verbal communication non-verbal communication non-verbal communication non-verbal communication non-verbal communication non-verbal communication technical communication technical communication technical communication technical communication technical communication technical communication  effective communication is essential for field officers to coordinate actions, maintain operational security, and ensure the success of immigration operations.  communication skills for field officers encompass verbal, non-verbal, and technical aspects: click on each buttons to learn more</slidetext>
+      <slidetext slideid="5rwfel609gt.6WvoEVTC9Kd" slidebank="false" type="slide">  importance of field signals: field signals are predefined visual or auditory signals used by law enforcement personnel, including immigration officers, to communicate and coordinate actions during operations.  these signals are of paramount importance for several reasons: operational security: field signals allow officers to maintain operational security by communicating silently, avoiding verbal communication that could be intercepted or compromised by adversaries. covert communication: in situations where silence is crucial, such as surveillance or stealthy movement, field signals enable officers to communicate without revealing their presence to potential threats. safety and identification: field signals help prevent friendly fire incidents by allowing officers to identify themselves or their status to teammates without using words. this reduces the risk of accidental injuries during operations.</slidetext>
+      <slidetext slideid="5rwfel609gt.5xchxgDQrLI" slidebank="false" type="slide">types of field signals field signals come in various forms, including visual, audible, electronic, and weapon-handling signals:  visual signals:  these include hand signals, flares, flags, or other visual cues used to convey messages discreetly.  for example, a raised closed fist may signal "stop," while a wave of the hand could mean "move forward." audible signals:  whistles, horns, sirens, or other sound-producing devices can be used as audible signals to convey specific messages or warnings. electronic signals:  radios, cell phones, and encrypted communication devices are essential tools for field officers to exchange information securely and efficiently. weapon handling signals:  officers use specific signals to communicate actions related to weapon handling, such as loading, unloading, firing, or changing positions. these signals are crucial for preventing accidental discharges and ensuring team coordination during engagements.</slidetext>
+      <slidetext slideid="5rwfel609gt.6Ed3Bgtcwrg" slidebank="false" type="slide">click next to continue communication protocols in immigration operations communication protocols are standardized procedures and guidelines that dictate how communication should occur during immigration operations.  these protocols enhance efficiency, security, and coordination among field officers  some of the communication protocols in immigration operations: use of call signs: officers adopt call signs or code names to identify themselves and their units during radio or electronic communication. this practice helps maintain operational security and prevents unauthorized access to information. radio frequency channel: officers are assigned specific radio frequency channels for communication. this ensures that messages are received by the intended recipients and avoids interference from unrelated transmissions.. encryption and secure communication: sensitive information is often transmitted using encrypted communication systems to protect data from interception by unauthorized parties. message authentication: to verify the authenticity of messages, officers may use authentication procedures, such as challenge-response codes or predetermined authentication questions. communication check-ins: regular check-in procedures are established to confirm the status and location of field officers during operations. this helps maintain situational awareness and ensures the safety of personnel. emergency codes and signals: predefined emergency codes and signals are established for critical situations, such as officer down, medical emergencies, or the need for backup.</slidetext>
+      <slidetext slideid="5rwfel609gt.65Xyl1HXj4R" slidebank="false" type="slide">click next to continue by adhering to communication protocols and using field signals effectively, immigration officers can maintain operational security, enhance situational awareness, and coordinate actions seamlessly during field operations.  these skills and procedures are crucial for the success and safety of immigration missions, especially in dynamic and potentially dangerous environments. in summary</slidetext>
+      <slidetext slideid="5rwfel609gt.6nxpxOJrrGq" slidebank="false" type="slide">        end of module 5 select the icon below to start module 5 knowledge check</slidetext>
+      <slidetext slideid="5rwfel609gt.6nL7cG5k563" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  to maintain silence and operational security incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 5 knowledge check question 1 what is the purpose of field signals in immigration operations?   select your choice:  to share personal updates with colleagues to share personal updates with colleagues to share personal updates with colleagues to share personal updates with colleagues to share personal updates with colleagues to share personal updates with colleagues to maintain silence and operational security to maintain silence and operational security to maintain silence and operational security to maintain silence and operational security to maintain silence and operational security to maintain silence and operational security to communicate with civilian population to communicate with civilian population to communicate with civilian population to communicate with civilian population to communicate with civilian population to communicate with civilian population a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5rwfel609gt.5ijBgv0VUZt" slidebank="false" type="slide">continue continue continue continue continue continue the correct answer is:  hand signals incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct module 5 knowledge check question 2 which of the following is a type of field signal?   select your choice:  written reports written reports written reports written reports written reports written reports hand signals hand signals hand signals hand signals hand signals hand signals vehicle reports vehicle reports vehicle reports vehicle reports vehicle reports vehicle reports a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6GC0cVQzfFs.6e5ghXGfpnp" slidebank="false" type="slide">final assessment</slidetext>
+      <slidetext slideid="6GC0cVQzfFs.6dKJGI7fgrV" slidebank="false" type="slide">exit course exit course exit course restart course restart course restart course you have completed the course. if you would like to restart or exit the course, select the options below:</slidetext>
+      <slidetext slideid="6RRMY7qBmQJ.6PV1rsdOf82" slidebank="false" type="slide">accessibility visual disabilities select your preferred accessibility option below to begin the course tailored to your specific disability. hearing disabilities motor disabilities cognitive disabilities</slidetext>
+      <slidetext slideid="5oWQju07m58" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to improve border security skills incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is a key objective of the basic field tactics course?   select your choice:  to enhance office management skills to enhance office management skills to enhance office management skills to enhance office management skills to enhance office management skills to enhance office management skills to improve border security skills to improve border security skills to improve border security skills to improve border security skills to improve border security skills to improve border security skills to train officers in it support to train officers in it support to train officers in it support to train officers in it support to train officers in it support to train officers in it support a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6fUhLVX7wNl" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  cordon and search incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct question final assessment which operation involves creating a perimeter around a target area?   select your choice:  intelligence gathering intelligence gathering intelligence gathering intelligence gathering intelligence gathering intelligence gathering cordon and search cordon and search cordon and search cordon and search cordon and search cordon and search navigation exercise navigation exercise navigation exercise navigation exercise navigation exercise navigation exercise a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5d4JgSY3I0D" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  treating all firearms as if they are loaded incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which principle is crucial in weapon handling?   select your choice:  keeping the finger on the trigger keeping the finger on the trigger keeping the finger on the trigger keeping the finger on the trigger keeping the finger on the trigger keeping the finger on the trigger treating all firearms as if they are loaded treating all firearms as if they are loaded treating all firearms as if they are loaded treating all firearms as if they are loaded treating all firearms as if they are loaded treating all firearms as if they are loaded pointing the weapon at colleagues pointing the weapon at colleagues pointing the weapon at colleagues pointing the weapon at colleagues pointing the weapon at colleagues pointing the weapon at colleagues a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5dJSUf6vA9B" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  document verification and security checks incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the main focus during checkpoint operations?   select your choice:  collecting taxes collecting taxes collecting taxes collecting taxes collecting taxes collecting taxes document verification and security checks document verification and security checks document verification and security checks document verification and security checks document verification and security checks document verification and security checks providing public information providing public information providing public information providing public information providing public information providing public information a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5kUuUDJ8RMU" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to locate and identify individuals or objects incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the purpose of tracking and tracing techniques?   select your choice:  to map out office procedures to map out office procedures to map out office procedures to map out office procedures to map out office procedures to map out office procedures to locate and identify individuals or objects to locate and identify individuals or objects to locate and identify individuals or objects to locate and identify individuals or objects to locate and identify individuals or objects to locate and identify individuals or objects to issue visas to issue visas to issue visas to issue visas to issue visas to issue visas a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6hXZ8tA0oxr" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  night operations incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which type of operation is primarily conducted at night for operational security?   select your choice:  day patrol day patrol day patrol day patrol day patrol day patrol night operations night operations night operations night operations night operations night operations office surveillance office surveillance office surveillance office surveillance office surveillance office surveillance a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="60tfVI2B8fu" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  hand signals incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which field signal is typically visual and silent?   select your choice:  whistles whistles whistles whistles whistles whistles hand signals hand signals hand signals hand signals hand signals hand signals radio transmissions radio transmissions radio transmissions radio transmissions radio transmissions radio transmissions a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6aTNjnD5fJ2" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  issuing passports incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which task is not a part of nis field tactics?   select your choice:  issuing passports issuing passports issuing passports issuing passports issuing passports issuing passports conducting surveillance conducting surveillance conducting surveillance conducting surveillance conducting surveillance conducting surveillance performing cordon operations performing cordon operations performing cordon operations performing cordon operations performing cordon operations performing cordon operations a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6BROi2wYfIk" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  assists in direction-finding incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the role of a compass in field operations?   select your choice:  provides real-time audio updates provides real-time audio updates provides real-time audio updates provides real-time audio updates provides real-time audio updates provides real-time audio updates assists in direction-finding assists in direction-finding assists in direction-finding assists in direction-finding assists in direction-finding assists in direction-finding measures distance in kilometers measures distance in kilometers measures distance in kilometers measures distance in kilometers measures distance in kilometers measures distance in kilometers a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5fPCGzyRtkD" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to ensure respectful interactions incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question why is professionalism important in immigration operations?   select your choice:  to enhance personal gain to enhance personal gain to enhance personal gain to enhance personal gain to enhance personal gain to enhance personal gain to ensure respectful interactions to ensure respectful interactions to ensure respectful interactions to ensure respectful interactions to ensure respectful interactions to ensure respectful interactions to avoid accountability to avoid accountability to avoid accountability to avoid accountability to avoid accountability to avoid accountability a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6Tjs220h64q" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to verify documentation and inspect for illegal items incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the primary purpose of setting up a checkpoint?   select your choice:  to create congestion to create congestion to create congestion to create congestion to create congestion to create congestion to verify documentation and inspect for illegal items to verify documentation and inspect for illegal items to verify documentation and inspect for illegal items to verify documentation and inspect for illegal items to verify documentation and inspect for illegal items to verify documentation and inspect for illegal items to monitor vehicle performance to monitor vehicle performance to monitor vehicle performance to monitor vehicle performance to monitor vehicle performance to monitor vehicle performance a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6fL0Cm5Mx79" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  clear communication and coordination incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is essential for effective cordon and search operations?   select your choice:  advanced it skills advanced it skills advanced it skills advanced it skills advanced it skills advanced it skills clear communication and coordination clear communication and coordination clear communication and coordination clear communication and coordination clear communication and coordination clear communication and coordination personal protective equipment only personal protective equipment only personal protective equipment only personal protective equipment only personal protective equipment only personal protective equipment only a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6qfMchfrF2Y" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  border patrol incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which type of patrol is commonly used for monitoring large border areas?   select your choice:  city patrol city patrol city patrol city patrol city patrol city patrol border patrol border patrol border patrol border patrol border patrol border patrol market patrol market patrol market patrol market patrol market patrol market patrol a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6Z99eCM0GPA" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  reduced likelihood of detection by adversaries incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which of the following is a benefit of night operations?   select your choice:  visibility to civilians visibility to civilians visibility to civilians visibility to civilians visibility to civilians visibility to civilians reduced likelihood of detection by adversaries reduced likelihood of detection by adversaries reduced likelihood of detection by adversaries reduced likelihood of detection by adversaries reduced likelihood of detection by adversaries reduced likelihood of detection by adversaries increased operational costs increased operational costs increased operational costs increased operational costs increased operational costs increased operational costs a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6BVomtRY5cH" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  respect for human rights incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is one critical aspect of ethical consideration in field operations?   select your choice:  respect for human rights respect for human rights respect for human rights respect for human rights respect for human rights respect for human rights increased use of force increased use of force increased use of force increased use of force increased use of force increased use of force collecting personal information indiscriminately collecting personal information indiscriminately collecting personal information indiscriminately collecting personal information indiscriminately collecting personal information indiscriminately collecting personal information indiscriminately a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5qVMFN2ZEYn" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  coordinated firing and maneuvering incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what does “fire and movement” refer to in tactical operations?   select your choice:  rapidly assembling a camp rapidly assembling a camp rapidly assembling a camp rapidly assembling a camp rapidly assembling a camp rapidly assembling a camp coordinated firing and maneuvering coordinated firing and maneuvering coordinated firing and maneuvering coordinated firing and maneuvering coordinated firing and maneuvering coordinated firing and maneuvering establishing command centers establishing command centers establishing command centers establishing command centers establishing command centers establishing command centers a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6Co6hhC55TJ" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  flashlight incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which of the following is not a tool used in navigation?   select your choice:  gps device gps device gps device gps device gps device gps device compass compass compass compass compass compass flashlight flashlight flashlight flashlight flashlight flashlight a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6O5U2JftecQ" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to align the map with the actual terrain incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the purpose of the orientation phase in map reading?   select your choice:  to fold the map for storage to fold the map for storage to fold the map for storage to fold the map for storage to fold the map for storage to fold the map for storage to align the map with the actual terrain to align the map with the actual terrain to align the map with the actual terrain to align the map with the actual terrain to align the map with the actual terrain to align the map with the actual terrain to estimate weather conditions to estimate weather conditions to estimate weather conditions to estimate weather conditions to estimate weather conditions to estimate weather conditions a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5ypY2ePUyOZ" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  keeping the muzzle pointed in a safe direction incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which of the following is critical for safety in weapon handling?   select your choice:  keeping the muzzle pointed in a safe direction keeping the muzzle pointed in a safe direction keeping the muzzle pointed in a safe direction keeping the muzzle pointed in a safe direction keeping the muzzle pointed in a safe direction keeping the muzzle pointed in a safe direction always keeping the weapon loaded always keeping the weapon loaded always keeping the weapon loaded always keeping the weapon loaded always keeping the weapon loaded always keeping the weapon loaded using firearms without proper training using firearms without proper training using firearms without proper training using firearms without proper training using firearms without proper training using firearms without proper training a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6TSDpaShWGi" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  estimating position based on distance and direction from a known point incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what does the term "dead reckoning" refer to in navigation?   select your choice:  tracking dead animals tracking dead animals tracking dead animals tracking dead animals tracking dead animals tracking dead animals estimating position based on distance and direction from a known point estimating position based on distance and direction from a known point estimating position based on distance and direction from a known point estimating position based on distance and direction from a known point estimating position based on distance and direction from a known point estimating position based on distance and direction from a known point calculating weather patterns calculating weather patterns calculating weather patterns calculating weather patterns calculating weather patterns calculating weather patterns a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5rBCYRSQhmn" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  real-time location accuracy incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is one advantage of using a gps in navigation?   select your choice:  automatic map updates automatic map updates automatic map updates automatic map updates automatic map updates automatic map updates real-time location accuracy real-time location accuracy real-time location accuracy real-time location accuracy real-time location accuracy real-time location accuracy visual signals for team communication visual signals for team communication visual signals for team communication visual signals for team communication visual signals for team communication visual signals for team communication a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6oSU7mlOqhO" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to maintain operational security and avoid miscommunication incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the role of communication protocols in field operations?   select your choice:  to standardize office conversations to standardize office conversations to standardize office conversations to standardize office conversations to standardize office conversations to standardize office conversations to maintain operational security and avoid miscommunication to maintain operational security and avoid miscommunication to maintain operational security and avoid miscommunication to maintain operational security and avoid miscommunication to maintain operational security and avoid miscommunication to maintain operational security and avoid miscommunication to reduce the need for radios to reduce the need for radios to reduce the need for radios to reduce the need for radios to reduce the need for radios to reduce the need for radios a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6jMUR2wXGxr" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  they allow for silent communication without compromising position incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question why are field signals important during covert operations?   select your choice:  they allow for silent communication without compromising position they allow for silent communication without compromising position they allow for silent communication without compromising position they allow for silent communication without compromising position they allow for silent communication without compromising position they allow for silent communication without compromising position they are used to signal non-team members they are used to signal non-team members they are used to signal non-team members they are used to signal non-team members they are used to signal non-team members they are used to signal non-team members they make operations easier to spot they make operations easier to spot they make operations easier to spot they make operations easier to spot they make operations easier to spot they make operations easier to spot a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5kUm8KgkMW2" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to safeguard and respect data privacy incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the ethical obligation of immigration officers regarding personal data?   select your choice:  to collect as much data as possible to collect as much data as possible to collect as much data as possible to collect as much data as possible to collect as much data as possible to collect as much data as possible to safeguard and respect data privacy to safeguard and respect data privacy to safeguard and respect data privacy to safeguard and respect data privacy to safeguard and respect data privacy to safeguard and respect data privacy to share data publicly to share data publicly to share data publicly to share data publicly to share data publicly to share data publicly a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5lvbf8eokZu" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to prevent accidental discharges and maintain team safety incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the purpose of fire control during tactical operations?   select your choice:  to conserve ammunition to conserve ammunition to conserve ammunition to conserve ammunition to conserve ammunition to conserve ammunition to improve aim accuracy to improve aim accuracy to improve aim accuracy to improve aim accuracy to improve aim accuracy to improve aim accuracy to prevent accidental discharges and maintain team safety to prevent accidental discharges and maintain team safety to prevent accidental discharges and maintain team safety to prevent accidental discharges and maintain team safety to prevent accidental discharges and maintain team safety to prevent accidental discharges and maintain team safety a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6TGzRKOht38" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  blue lines or shapes incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which type of map symbol is typically used to indicate water bodies?   select your choice:  blue lines or shapes blue lines or shapes blue lines or shapes blue lines or shapes blue lines or shapes blue lines or shapes red circles red circles red circles red circles red circles red circles black squares black squares black squares black squares black squares black squares a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6UncjiveTel" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to relate map features to real-life observations for position identification incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the function of terrain association in navigation?   select your choice:  to create personal maps to create personal maps to create personal maps to create personal maps to create personal maps to create personal maps to relate map features to real-life observations for position identification to relate map features to real-life observations for position identification to relate map features to real-life observations for position identification to relate map features to real-life observations for position identification to relate map features to real-life observations for position identification to relate map features to real-life observations for position identification to estimate border length to estimate border length to estimate border length to estimate border length to estimate border length to estimate border length a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="647HWfFcd9T" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  publicly announcing their location incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which of the following is not a responsibility of immigration officers in night operations?   select your choice:  maintaining stealth maintaining stealth maintaining stealth maintaining stealth maintaining stealth maintaining stealth utilizing night vision or low-light equipment utilizing night vision or low-light equipment utilizing night vision or low-light equipment utilizing night vision or low-light equipment utilizing night vision or low-light equipment utilizing night vision or low-light equipment publicly announcing their location publicly announcing their location publicly announcing their location publicly announcing their location publicly announcing their location publicly announcing their location a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5ZCx7Hg4b6r" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to cover multiple points efficiently incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question why is teamwork essential in cordon and search operations?   select your choice:  to cover multiple points efficiently to cover multiple points efficiently to cover multiple points efficiently to cover multiple points efficiently to cover multiple points efficiently to cover multiple points efficiently to increase paperwork to increase paperwork to increase paperwork to increase paperwork to increase paperwork to increase paperwork to reduce accountability to reduce accountability to reduce accountability to reduce accountability to reduce accountability to reduce accountability a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6F2644vs4Be" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to prevent adversaries from moving freely incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the main goal of suppressive fire in tactical movement?   select your choice:  to warn civilians to warn civilians to warn civilians to warn civilians to warn civilians to warn civilians to prevent adversaries from moving freely to prevent adversaries from moving freely to prevent adversaries from moving freely to prevent adversaries from moving freely to prevent adversaries from moving freely to prevent adversaries from moving freely to slow down teammates to slow down teammates to slow down teammates to slow down teammates to slow down teammates to slow down teammates a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6537u0VrLfU" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  radio incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question which communication device is essential for secure, encrypted communication in field operations?   select your choice:  radio radio radio radio radio radio compass compass compass compass compass compass flashlight flashlight flashlight flashlight flashlight flashlight a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="5s03uPyu9ZA" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  clearing the weapon and checking for rounds incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is an essential step before stripping a rifle for maintenance?   select your choice:  leaving the weapon loaded leaving the weapon loaded leaving the weapon loaded leaving the weapon loaded leaving the weapon loaded leaving the weapon loaded clearing the weapon and checking for rounds clearing the weapon and checking for rounds clearing the weapon and checking for rounds clearing the weapon and checking for rounds clearing the weapon and checking for rounds clearing the weapon and checking for rounds assembling the rifle immediately assembling the rifle immediately assembling the rifle immediately assembling the rifle immediately assembling the rifle immediately assembling the rifle immediately a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6Ouz0M8ZXMk" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  respecting the rights of individuals within the perimeter incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what is the primary ethical consideration when conducting cordon and search operations?   select your choice:  ensuring maximum force is used ensuring maximum force is used ensuring maximum force is used ensuring maximum force is used ensuring maximum force is used ensuring maximum force is used respecting the rights of individuals within the perimeter respecting the rights of individuals within the perimeter respecting the rights of individuals within the perimeter respecting the rights of individuals within the perimeter respecting the rights of individuals within the perimeter respecting the rights of individuals within the perimeter ignoring protocols for speed ignoring protocols for speed ignoring protocols for speed ignoring protocols for speed ignoring protocols for speed ignoring protocols for speed a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6HjlLT9L2KC" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  topographic map incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question what type of map provides the most accurate depiction of terrain features?   select your choice:  road map road map road map road map road map road map topographic map topographic map topographic map topographic map topographic map topographic map political map political map political map political map political map political map a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+      <slidetext slideid="6GDEhsfHKDG" slidebank="true" type="slide">continue continue continue continue continue continue the correct answer is:  to improve stability and accuracy incorrect continue continue continue continue continue continue that's right!  you selected the correct response. correct final assessment question in weapon handling, why is it essential to control breathing during firing?   select your choice:  to stay quiet to stay quiet to stay quiet to stay quiet to stay quiet to stay quiet to improve stability and accuracy to improve stability and accuracy to improve stability and accuracy to improve stability and accuracy to improve stability and accuracy to improve stability and accuracy to avoid exhaustion to avoid exhaustion to avoid exhaustion to avoid exhaustion to avoid exhaustion to avoid exhaustion a b c select submit to continue.   sumbit   sumbit   sumbit   sumbit   sumbit   sumbit  </slidetext>
+    </search>
+  </nav_data>
+  <resource_data description="&lt;p align='left'&gt;&lt;font face='Arial' style='font-size: 11px;' size='11' color='#BABBBA'&gt;Here are some useful links and documents:&lt;/font&gt;&lt;/p&gt;">
+    <resources>
+      <resource url="story_content/external_files/INFORMATION SECURITY.pdf" image="story_content/6WJGdFqFggw.png" title="INFORMATION SECURITY" />
+    </resources>
+  </resource_data>
+  <transcript_data />
+  <glossary_data>
+    <terms>
+      <term title=" CA">Certificate Authority</term>
+      <term title="NIS">Nigerian Immigration Service</term>
+    </terms>
+  </glossary_data>
+</bwFrame>
